@@ -79,7 +79,7 @@ h3{font-size:28px;line-height:1.15;margin:18px 0 6px}
 .escena{width:100%;max-height:68vh;object-fit:contain}
 .contacto:empty{display:none}
 .contacto{margin:36px 0 0;display:flex;flex-wrap:wrap;gap:12px 24px}
-.contacto a{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:28px;background:var(--verde);color:#fff;
+.contacto a{display:inline-flex;align-items:center;min-height:56px;padding:8px 28px;border-radius:28px;background:var(--verde);color:#fff;
   font:600 20px var(--titulo);text-decoration:none}
 .contacto a:hover{background:var(--tinta)}
 
