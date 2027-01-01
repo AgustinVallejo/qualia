@@ -1,6 +1,6 @@
 // Datos de contacto. Mientras estén vacíos, el sitio no muestra botones de contacto.
 // whatsapp: número con indicativo y sin espacios, por ejemplo '573001234567'.
-const CONTACTO = { whatsapp: '', correo: '' };
+const CONTACTO = { whatsapp: '', correo: 'info@qualiatech.org' };
 
 const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -13,7 +13,7 @@ for (const p of document.querySelectorAll('.contacto')) {
     p.append(a);
   };
   if (CONTACTO.whatsapp) enlace('Escríbenos por WhatsApp', `https://wa.me/${CONTACTO.whatsapp}?text=${mensaje}`);
-  if (CONTACTO.correo) enlace('Escríbenos un correo', `mailto:${CONTACTO.correo}?subject=Qualia&body=${mensaje}`);
+  if (CONTACTO.correo) enlace(`Escríbenos a ${CONTACTO.correo}`, `mailto:${CONTACTO.correo}?subject=Cursos%20Qualia&body=${mensaje}`);
 }
 
 /* ---------- Burbujas: cada una abre el detalle de su curso ---------- */
