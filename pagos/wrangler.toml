@@ -15,7 +15,7 @@ META_API = "https://graph.facebook.com/v25.0"
 [[d1_databases]]
 binding = "DB"
 database_name = "qualia-pagos"
-database_id = "PENDIENTE" # lo entrega `npx wrangler d1 create qualia-pagos`
+database_id = "ceceedfc-f2fd-40ed-90e6-91ccb736d4ff" # no es secreto
 
 # Secretos, nunca en este archivo (ver README.md):
 # WOMPI_LLAVE_PUBLICA, WOMPI_INTEGRIDAD, WOMPI_EVENTOS, WHATSAPP_TOKEN, WHATSAPP_NUMERO_ID
