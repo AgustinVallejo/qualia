@@ -2,6 +2,8 @@
 
 Sitio web de Qualia, cursos presenciales de inteligencia artificial en Medellín.
 
+Se publica con GitHub Pages en https://qualiatech.org (el archivo `CNAME` guarda el dominio).
+
 Es HTML, CSS y JavaScript sin dependencias ni compilación. Para verlo, abre `index.html` o corre `python3 -m http.server`.
 
 - `index.html`: los textos y los dos cursos.
