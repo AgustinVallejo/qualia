@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<title>Qualia: cursos de inteligencia artificial en Medellín</title>
+<meta name="claude:search" content="Sitio web de Qualia, cursos presenciales de inteligencia artificial en Medellín. Fondo de gradiente azul y morado que sigue el mouse y dos burbujas con ojos, una por curso, que se abren para mostrar el detalle.">
+<meta name="description" content="Cursos presenciales de inteligencia artificial en Medellín, para el público general y para empresas.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#CBD5F7">
+<link rel="icon" href="recursos/icono.svg" type="image/svg+xml">
+<link rel="preload" href="recursos/fuentes/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="fondo" aria-hidden="true"></canvas>
+<div id="grano" aria-hidden="true"></div>
+
+<main>
+  <img class="logo" src="recursos/logo.svg" alt="Qualia" width="677" height="200">
+
+  <div class="saludo">
+    <h1>Piérdele el miedo a la inteligencia artificial</h1>
+    <p>Cursos presenciales en Medellín, para aprender haciendo.</p>
+  </div>
+
+  <nav class="burbujas" aria-label="Cursos">
+    <a class="burbuja abierto" href="#abierto">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M96 14C141 14 174 47 174 92 174 112 168 129 157 142 163 152 171 158 182 160 188 161 189 168 184 171 166 182 143 178 130 165 120 169 108 171 96 171 51 171 18 137 18 92S51 14 96 14Z"/>
+        <g class="ojos"><ellipse cx="77" cy="62" rx="10" ry="15"/><ellipse cx="115" cy="62" rx="10" ry="15"/></g>
+      </svg>
+      <span class="letrero"><strong>Curso abierto</strong><span>Para cualquier persona con curiosidad</span></span>
+    </a>
+    <a class="burbuja empresas" href="#empresas">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <path transform="matrix(-1 0 0 1 200 0)" d="M96 14C141 14 174 47 174 92 174 112 168 129 157 142 163 152 171 158 182 160 188 161 189 168 184 171 166 182 143 178 130 165 120 169 108 171 96 171 51 171 18 137 18 92S51 14 96 14Z"/>
+        <g class="ojos"><ellipse cx="85" cy="62" rx="10" ry="15"/><ellipse cx="123" cy="62" rx="10" ry="15"/></g>
+      </svg>
+      <span class="letrero"><strong>Para empresas</strong><span>Para entrenar a todo tu equipo</span></span>
+    </a>
+  </nav>
+</main>
+
+<dialog id="abierto" aria-labelledby="t-abierto">
+  <div class="detalle">
+    <button class="cerrar" type="button">Volver</button>
+    <h2 id="t-abierto">Curso abierto</h2>
+    <p class="intro">Cuatro sesiones presenciales de dos horas. Empezamos desde cero y terminamos conversando sobre el futuro.</p>
+    <ol class="sesiones">
+      <li><img src="recursos/cursantes/llegar.svg" alt=""><h3>Primeros pasos</h3><p>Conoces las herramientas que hay y haces tus primeros ejercicios.</p></li>
+      <li><img src="recursos/cursantes/crear.svg" alt=""><h3>Ir más allá</h3><p>Creas juegos, videos y artefactos, procesas datos y haces código.</p></li>
+      <li><img src="recursos/cursantes/saludar.svg" alt=""><h3>Agentes</h3><p>Pones a la IA a trabajar por ti y a usar el computador.</p></li>
+      <li><img src="recursos/cursantes/pensar.svg" alt=""><h3>El futuro</h3><p>Hablamos de la singularidad y de hacia dónde va esta tecnología.</p></li>
+    </ol>
+    <p class="contacto" data-mensaje="Hola, quiero inscribirme en el curso abierto de Qualia."></p>
+  </div>
+</dialog>
+
+<dialog id="empresas" aria-labelledby="t-empresas">
+  <div class="detalle dos">
+    <button class="cerrar" type="button">Volver</button>
+    <div>
+      <h2 id="t-empresas">Para empresas</h2>
+      <p class="intro">Entrenamos a tu equipo en inteligencia artificial, en persona y con ejercicios prácticos.</p>
+      <ul class="puntos">
+        <li>Herramientas para el trabajo de todos los días</li>
+        <li>Crear, procesar datos y hacer código con IA</li>
+        <li>Agentes que trabajan en el computador</li>
+      </ul>
+      <p class="contacto" data-mensaje="Hola, quiero un curso de Qualia para mi empresa."></p>
+    </div>
+    <img class="escena" src="recursos/cursantes/explicar.svg" alt="">
+  </div>
+</dialog>
+
+<script src="sitio.js"></script>
+</body>
+</html>
