@@ -1,0 +1,21 @@
+name = "qualia-pagos"
+main = "src/index.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+# "prueba" solo acepta llaves pub_test_ de Wompi y simula el WhatsApp si no hay token.
+MODO = "prueba"
+# Precio en pesos. 150000 es la tarifa anterior, solo para probar: la de 2027 está por definir.
+CURSOS = '{"abierto":{"nombre":"Curso abierto de IA","precio":150000}}'
+URL_REGRESO = "https://qualiatech.org/"
+WHATSAPP_PLANTILLA = "confirmacion_pago"
+WHATSAPP_IDIOMA = "es"
+META_API = "https://graph.facebook.com/v25.0"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "qualia-pagos"
+database_id = "ceceedfc-f2fd-40ed-90e6-91ccb736d4ff" # no es secreto
+
+# Secretos, nunca en este archivo (ver README.md):
+# WOMPI_LLAVE_PUBLICA, WOMPI_INTEGRIDAD, WOMPI_EVENTOS, WHATSAPP_TOKEN, WHATSAPP_NUMERO_ID
